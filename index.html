@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Saya</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f4f4;color:#333}
+header,footer{background:#111;color:#fff;text-align:center;padding:15px}
+nav a{color:#fff;text-decoration:none;margin:0 10px}
+section{padding:60px 20px;text-align:center}
+.hero{min-height:80vh;display:flex;flex-direction:column;justify-content:center;background:#fff}
+.hero span{color:#00adb5}
+.btn{display:inline-block;margin-top:15px;padding:10px 20px;background:#00adb5;color:#fff;text-decoration:none;border-radius:5px}
+.project-container{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
+.card{background:#fff;padding:20px;border-radius:10px;width:250px}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Portfolio</h1>
+  <nav>
+    <a href="#about">Tentang</a>
+    <a href="#project">Project</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Halo, Saya <span>Kadafi</span></h2>
+  <p>Web Developer | Freelancer</p>
+  <a href="#project" class="btn">Lihat Project</a>
+</section>
+
+<section id="about">
+  <h2>Tentang Saya</h2>
+  <p>Saya adalah Kadafi yang suka membuat website modern dan responsive.</p>
+</section>
+
+<section id="project">
+  <h2>Project Saya</h2>
+  <div class="project-container">
+    <div class="card">Website Toko Online</div>
+    <div class="card">Portfolio Website</div>
+    <div class="card">Landing Page</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Kontak</h2>
+  <p>Email: emailkamu@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Portfolio Saya</p>
+</footer>
+
+</body>
+</html>
